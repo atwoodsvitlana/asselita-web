@@ -507,6 +507,8 @@ main > section.section:not(.hero), #desserts, #how-to-order, #reviews, #story, #
 /* Breathing room above the footer */
 main > section.section#quote { padding-bottom: clamp(80px, 9vw, 130px); }
 /* Custom cakes page: cakes on both sides, flavors in the middle */
+.cakes-back { margin: 0 0 22px; }
+.cakes-back .button { text-decoration: none; }
 .cakes-page { max-width: 1104px; margin: 0 auto; padding: 32px 24px clamp(80px, 9vw, 130px); }
 .cakes-heading { text-align: center; margin-bottom: 28px; }
 .cakes-heading h1 { font-size: clamp(44px, 6vw, 60px); font-weight: 500; line-height: 1; margin: 6px 0 0; letter-spacing: 0; }
@@ -792,6 +794,7 @@ main > section.section#quote { padding-bottom: clamp(80px, 9vw, 130px); }
 </header>
 <main>
 <section class="cakes-page" id="custom-cakes">
+<div class="cakes-back"><a class="button" href="index.html#desserts">← Go Back</a></div>
 <div class="cakes-heading"><span class="eyebrow">Made to order</span><h1>Custom cakes</h1></div>
 <div class="cakes-layout">
 <aside class="allergen" role="note"><span class="allergen-mark" aria-hidden="true">!</span><span class="eyebrow">Allergen Notice</span><p>Some flavors contain nuts. All cakes and desserts are prepared in a kitchen that handles nuts, dairy, eggs, wheat, and other allergens.</p></aside>
