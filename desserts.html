@@ -929,6 +929,9 @@ main > section.section#quote { padding-bottom: clamp(80px, 9vw, 130px); }
 .menu-card .menu-item { font-size: 23px; font-weight: 700; color: #8f3550; }
 .menu-item span { font-size: 18px; font-weight: 400; }
 @media (max-width: 430px) { .menu-card .menu-item { font-size: 21px; } .menu-item span { font-size: 16px; } }
+/* Dozen prices: regular text color, "per dozen" underneath */
+.menu-item .menu-price { color: var(--chocolate); text-align: right; line-height: 1.1; }
+.menu-price small { display: block; font-family: var(--sans); font-size: 11px; color: #766b63; }
 </style><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/></head>
 <body><header>
 <nav aria-label="Main navigation" class="nav">
@@ -960,15 +963,15 @@ main > section.section#quote { padding-bottom: clamp(80px, 9vw, 130px); }
 <p><strong>Allergen Notice</strong> — Made without gluten-containing ingredients in a shared kitchen that also handles wheat. Cross-contact is possible. Pistachio Raspberry contains tree nuts.</p>
 </aside>
 <hr class="menu-rule"/>
-<h3 class="menu-item">Cake Pops<span>(from $45 a dozen)</span></h3>
+<h3 class="menu-item">Cake Pops<span class="menu-price">$45+<small>per dozen</small></span></h3>
 <p class="menu-flavors"><strong>Flavors:</strong> Vanilla <span class="flavor-dot" aria-hidden="true"></span> Chocolate <span class="flavor-dot" aria-hidden="true"></span> Funfetti</p>
 
 <hr class="menu-rule"/>
-<h3 class="menu-item">Cakesicles<span>(from $55 a dozen)</span></h3>
+<h3 class="menu-item">Cakesicles<span class="menu-price">$55+<small>per dozen</small></span></h3>
 <p class="menu-flavors"><strong>Flavors:</strong> Vanilla <span class="flavor-dot" aria-hidden="true"></span> Chocolate <span class="flavor-dot" aria-hidden="true"></span> Funfetti</p>
 
 <hr class="menu-rule"/>
-<h3 class="menu-item">Cupcakes<span>(from $50 a dozen)</span></h3>
+<h3 class="menu-item">Cupcakes<span class="menu-price">$50+<small>per dozen</small></span></h3>
 <p class="menu-flavors"><strong>Flavors:</strong> Vanilla <span class="flavor-dot" aria-hidden="true"></span> Chocolate <span class="flavor-dot" aria-hidden="true"></span> Red Velvet</p>
 <p class="menu-small">Add strawberry or raspberry filling · +$10 per dozen</p>
 <p class="menu-small">Minimum order: one dozen per item. Choose one flavor per dozen. Starting prices are for simple designs; custom decorations are quoted separately.</p>
