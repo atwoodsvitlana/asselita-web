@@ -987,6 +987,12 @@ input::file-selector-button { font: 600 10px var(--sans); letter-spacing: .12em;
   .layout-c .b-photo { aspect-ratio: 3 / 4; }
 }
 @media (max-width: 480px) { .b-grid { grid-template-columns: 1fr; } .layout-c .b-form { padding: 24px 16px; } }
+/* Photo hover: gentle zoom inside the arch, with a soft lift (same as the Desserts page) */
+.b-photo { isolation: isolate; transition: box-shadow .35s ease, transform .35s ease; }
+.b-photo img { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.b-photo:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(74,49,43,.2); }
+.b-photo:hover img { transform: scale(1.07); }
+@media (prefers-reduced-motion: reduce) { .b-photo:hover, .b-photo:hover img { transform: none; } }
 </style><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/></head>
 <body><header>
 <nav aria-label="Main navigation" class="nav">
