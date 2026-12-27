@@ -928,6 +928,9 @@ main > section.section#quote { padding-bottom: clamp(80px, 9vw, 130px); }
 /* Dozen prices: regular text color, "per dozen" underneath */
 .menu-item .menu-price { color: var(--chocolate); text-align: right; line-height: 1.1; }
 .menu-price small { display: block; font-family: var(--sans); font-size: 11px; color: #766b63; }
+/* Flavor prices on the right; softer menu frame corners */
+.flavor-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.menu-card { border-radius: 5px; }
 </style></head>
 <body><header>
 <nav aria-label="Main navigation" class="nav">
@@ -952,8 +955,8 @@ main > section.section#quote { padding-bottom: clamp(80px, 9vw, 130px); }
 <h2 class="menu-title" id="page-title">The Dessert Menu</h2>
 <h3 class="menu-item">Meringue Roulade</h3>
 <p>Light, airy rolls made with whipped egg whites, delicately crisp on the outside and soft inside.</p>
-<p class="menu-prices">Berry Vanilla · $50<br/><small>Vanilla cream with a bright strawberry filling.</small></p>
-<p class="menu-prices">Pistachio Raspberry · $60<br/><small>Made with real pistachios and a tart raspberry filling.</small></p>
+<p class="menu-prices"><span class="flavor-row"><span>Berry Vanilla</span><span>$50</span></span><small>Vanilla cream with a bright strawberry filling.</small></p>
+<p class="menu-prices"><span class="flavor-row"><span>Pistachio Raspberry</span><span>$60</span></span><small>Made with real pistachios and a tart raspberry filling.</small></p>
 <aside aria-label="Allergen notice" class="allergen-notice dessert-specific-notice">
 <span aria-hidden="true" class="notice-icon">ⓘ</span>
 <p><strong>Allergen Notice</strong> — Made without gluten-containing ingredients in a shared kitchen that also handles wheat. Cross-contact is possible. Pistachio Raspberry contains tree nuts.</p>
